@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sadaye Yateem Foundation</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Noto+Nastaliq+Urdu:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">Sadaye Yateem</div>
+        <div class="nav-links">
+            <a href="#about" data-en="About Us" data-ur="ہمارے بارے میں">About Us</a>
+            <a href="#donate" data-en="Donate" data-ur="عطیہ دیں">Donate</a>
+            <a href="#stories" data-en="Success Stories" data-ur="کامیابی کی کہانیاں">Success Stories</a>
+            <button id="langToggle" class="btn-secondary">Eng / اردو</button>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h1 data-en="Empowering Orphans for a Brighter Future" data-ur="یتیموں کو روشن مستقبل کے لیے بااختیار بنانا">Empowering Orphans for a Brighter Future</h1>
+            <p data-en="Your support provides education, shelter, and hope." data-ur="آپ کا تعاون تعلیم، پناہ گاہ اور امید فراہم کرتا ہے۔">Your support provides education, shelter, and hope.</p>
+            <a href="#donate" class="btn-primary" data-en="Donate Now" data-ur="ابھی عطیہ کریں">Donate Now</a>
+        </div>
+    </header>
+
+    <section id="donate" class="tracker-section">
+        <h2 data-en="Monthly Donation Goal" data-ur="ماہانہ عطیہ کا ہدف">Monthly Donation Goal</h2>
+        <div class="tracker-container">
+            <div class="progress-bar">
+                <div class="progress-fill" style="width: 0%;"></div>
+            </div>
+            <div class="tracker-stats">
+                <span data-en="$0 Raised" data-ur="$0 جمع ہوئے">$0 Raised</span>
+                <span data-en="Goal: $10,000" data-ur="ہدف: $10,000">Goal: $10,000</span>
+            </div>
+            <a href="#donate" class="btn-primary" data-en="Contribute" data-ur="حصہ ڈالیں">Contribute</a>
+        </div>
+    </section>
+
+    <section id="stories" class="stories-section">
+        <h2 data-en="Success Stories" data-ur="کامیابی کی کہانیاں">Success Stories</h2>
+        <div class="stories-grid">
+            <div class="story-card">
+                <div class="story-image" style="background: url('https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&q=80&w=400') center/cover;"></div>
+                <h3 data-en="Ali's Journey to College" data-ur="علی کا کالج کا سفر">Ali's Journey to College</h3>
+                <p data-en="Thanks to our sponsors, Ali is now pursuing a degree in computer science." data-ur="ہمارے سپانسرز کی بدولت، علی اب کمپیوٹر سائنس میں ڈگری حاصل کر رہا ہے۔">Thanks to our sponsors, Ali is now pursuing a degree in computer science.</p>
+            </div>
+            <div class="story-card">
+                <div class="story-image" style="background: url('https://images.unsplash.com/photo-1516627145497-ae6968895b74?auto=format&fit=crop&q=80&w=400') center/cover;"></div>
+                <h3 data-en="Fatima's New Home" data-ur="فاطمہ کا نیا گھر">Fatima's New Home</h3>
+                <p data-en="Fatima and her siblings found a safe haven in our dedicated housing program." data-ur="فاطمہ اور اس کے بہن بھائیوں نے ہمارے رہائشی پروگرام میں ایک محفوظ پناہ گاہ حاصل کی۔">Fatima and her siblings found a safe haven in our dedicated housing program.</p>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
